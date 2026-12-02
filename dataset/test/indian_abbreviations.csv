@@ -1,0 +1,101 @@
+ABBREVIATION,CONTEXT,MEANING,CATEGORY
+OD,Take medicine once daily (example 1),Once daily,Dosing
+BD,Take medicine twice daily (example 2),Twice daily,Dosing
+TDS,Take medicine three times daily (example 3),Three times daily,Dosing
+QID,Take medicine four times daily (example 4),Four times daily,Dosing
+HS,Take medicine at bedtime (example 5),At bedtime,Dosing
+SOS,Use medicine only when required (example 6),If required,Dosing
+PRN,Medicine to be taken when needed (example 7),As needed,Dosing
+PT,Patient referred for physical therapy (example 8),Physical therapy,Rehabilitation
+PT,Blood coagulation report shows PT value (example 9),Prothrombin time,Laboratory
+BP,Patient blood pressure recorded (example 10),Blood pressure,Clinical
+HR,Patient heart rate recorded (example 11),Heart rate,Clinical
+RR,Patient respiratory rate recorded (example 12),Respiratory rate,Clinical
+SOB,Patient complains of shortness of breath (example 13),Shortness of breath,Clinical
+DM,Patient has a history of diabetes mellitus (example 14),Diabetes mellitus,Disease
+HTN,Patient has hypertension (example 15),Hypertension,Disease
+CBC,Complete blood count test ordered (example 16),Complete blood count,Laboratory
+ECG,Electrocardiogram performed (example 17),Electrocardiogram,Test
+MRI,Magnetic resonance imaging performed (example 18),Magnetic resonance imaging,Test
+CT,Computed tomography scan performed (example 19),Computed tomography,Test
+IV,Fluid administered intravenously (example 20),Intravenous,Route
+OD,Take medicine once daily (example 21),Once daily,Dosing
+BD,Take medicine twice daily (example 22),Twice daily,Dosing
+TDS,Take medicine three times daily (example 23),Three times daily,Dosing
+QID,Take medicine four times daily (example 24),Four times daily,Dosing
+HS,Take medicine at bedtime (example 25),At bedtime,Dosing
+SOS,Use medicine only when required (example 26),If required,Dosing
+PRN,Medicine to be taken when needed (example 27),As needed,Dosing
+PT,Patient referred for physical therapy (example 28),Physical therapy,Rehabilitation
+PT,Blood coagulation report shows PT value (example 29),Prothrombin time,Laboratory
+BP,Patient blood pressure recorded (example 30),Blood pressure,Clinical
+HR,Patient heart rate recorded (example 31),Heart rate,Clinical
+RR,Patient respiratory rate recorded (example 32),Respiratory rate,Clinical
+SOB,Patient complains of shortness of breath (example 33),Shortness of breath,Clinical
+DM,Patient has a history of diabetes mellitus (example 34),Diabetes mellitus,Disease
+HTN,Patient has hypertension (example 35),Hypertension,Disease
+CBC,Complete blood count test ordered (example 36),Complete blood count,Laboratory
+ECG,Electrocardiogram performed (example 37),Electrocardiogram,Test
+MRI,Magnetic resonance imaging performed (example 38),Magnetic resonance imaging,Test
+CT,Computed tomography scan performed (example 39),Computed tomography,Test
+IV,Fluid administered intravenously (example 40),Intravenous,Route
+OD,Take medicine once daily (example 41),Once daily,Dosing
+BD,Take medicine twice daily (example 42),Twice daily,Dosing
+TDS,Take medicine three times daily (example 43),Three times daily,Dosing
+QID,Take medicine four times daily (example 44),Four times daily,Dosing
+HS,Take medicine at bedtime (example 45),At bedtime,Dosing
+SOS,Use medicine only when required (example 46),If required,Dosing
+PRN,Medicine to be taken when needed (example 47),As needed,Dosing
+PT,Patient referred for physical therapy (example 48),Physical therapy,Rehabilitation
+PT,Blood coagulation report shows PT value (example 49),Prothrombin time,Laboratory
+BP,Patient blood pressure recorded (example 50),Blood pressure,Clinical
+HR,Patient heart rate recorded (example 51),Heart rate,Clinical
+RR,Patient respiratory rate recorded (example 52),Respiratory rate,Clinical
+SOB,Patient complains of shortness of breath (example 53),Shortness of breath,Clinical
+DM,Patient has a history of diabetes mellitus (example 54),Diabetes mellitus,Disease
+HTN,Patient has hypertension (example 55),Hypertension,Disease
+CBC,Complete blood count test ordered (example 56),Complete blood count,Laboratory
+ECG,Electrocardiogram performed (example 57),Electrocardiogram,Test
+MRI,Magnetic resonance imaging performed (example 58),Magnetic resonance imaging,Test
+CT,Computed tomography scan performed (example 59),Computed tomography,Test
+IV,Fluid administered intravenously (example 60),Intravenous,Route
+OD,Take medicine once daily (example 61),Once daily,Dosing
+BD,Take medicine twice daily (example 62),Twice daily,Dosing
+TDS,Take medicine three times daily (example 63),Three times daily,Dosing
+QID,Take medicine four times daily (example 64),Four times daily,Dosing
+HS,Take medicine at bedtime (example 65),At bedtime,Dosing
+SOS,Use medicine only when required (example 66),If required,Dosing
+PRN,Medicine to be taken when needed (example 67),As needed,Dosing
+PT,Patient referred for physical therapy (example 68),Physical therapy,Rehabilitation
+PT,Blood coagulation report shows PT value (example 69),Prothrombin time,Laboratory
+BP,Patient blood pressure recorded (example 70),Blood pressure,Clinical
+HR,Patient heart rate recorded (example 71),Heart rate,Clinical
+RR,Patient respiratory rate recorded (example 72),Respiratory rate,Clinical
+SOB,Patient complains of shortness of breath (example 73),Shortness of breath,Clinical
+DM,Patient has a history of diabetes mellitus (example 74),Diabetes mellitus,Disease
+HTN,Patient has hypertension (example 75),Hypertension,Disease
+CBC,Complete blood count test ordered (example 76),Complete blood count,Laboratory
+ECG,Electrocardiogram performed (example 77),Electrocardiogram,Test
+MRI,Magnetic resonance imaging performed (example 78),Magnetic resonance imaging,Test
+CT,Computed tomography scan performed (example 79),Computed tomography,Test
+IV,Fluid administered intravenously (example 80),Intravenous,Route
+OD,Take medicine once daily (example 81),Once daily,Dosing
+BD,Take medicine twice daily (example 82),Twice daily,Dosing
+TDS,Take medicine three times daily (example 83),Three times daily,Dosing
+QID,Take medicine four times daily (example 84),Four times daily,Dosing
+HS,Take medicine at bedtime (example 85),At bedtime,Dosing
+SOS,Use medicine only when required (example 86),If required,Dosing
+PRN,Medicine to be taken when needed (example 87),As needed,Dosing
+PT,Patient referred for physical therapy (example 88),Physical therapy,Rehabilitation
+PT,Blood coagulation report shows PT value (example 89),Prothrombin time,Laboratory
+BP,Patient blood pressure recorded (example 90),Blood pressure,Clinical
+HR,Patient heart rate recorded (example 91),Heart rate,Clinical
+RR,Patient respiratory rate recorded (example 92),Respiratory rate,Clinical
+SOB,Patient complains of shortness of breath (example 93),Shortness of breath,Clinical
+DM,Patient has a history of diabetes mellitus (example 94),Diabetes mellitus,Disease
+HTN,Patient has hypertension (example 95),Hypertension,Disease
+CBC,Complete blood count test ordered (example 96),Complete blood count,Laboratory
+ECG,Electrocardiogram performed (example 97),Electrocardiogram,Test
+MRI,Magnetic resonance imaging performed (example 98),Magnetic resonance imaging,Test
+CT,Computed tomography scan performed (example 99),Computed tomography,Test
+IV,Fluid administered intravenously (example 100),Intravenous,Route

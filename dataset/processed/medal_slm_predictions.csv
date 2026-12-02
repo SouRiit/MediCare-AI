@@ -1,0 +1,1001 @@
+ABBREVIATION,CONTEXT,EXPECTED,PREDICTION,EXACT_MATCH
+FRC,89,functional residual capacity,FRC,False
+PG,34,pyogenic granuloma,Pregnancy,False
+PE,97,phosphorylethanolamine,PE (Not applicable),False
+SE,47,stress echocardiography,SE (Not applicable),False
+SMR,57,severe mental retardation,SMR,False
+MBL,99,metallobetalactamase,MBL,False
+AFC,43,antral follicle count,AFC,False
+TI,160,thalassemia intermedia,TI (160),False
+EC,3,electrochemical,EC,False
+EM,57,eye movement,EM (57),False
+MC,196,magnocellular,"MC expands to ""Methylcobalamin.""",False
+Pr,33,prealbumin,Pr,False
+EF,40,enteral feeding,EF (Elevated Fasting Plasma Glucose),False
+CPPs,0,cellpenetrating peptides,CPPs,False
+DM,72,patients with diabetes mellitus,"DM is an abbreviation for ""diabetes mellitus,"" which refers to a group of metabolic disorders characterized by high blood sugar levels and impaired glucose tolerance. The context provided, ""72,"" does not seem relevant to the meaning of the abbreviation.",False
+EPEC,64,enteropathogenic,EPEC,False
+CTC,102,computed tomographic colonography,CTC (102),False
+ONH,14,optic nerve hypoplasia,ONH,False
+FHV,74,feline herpesvirus,FHV,False
+CS,10,strain,CS,False
+GB,56,gastric banding,GB,False
+PVH,129,paraventricular,PVH,False
+CIA,47,common iliac artery,CIA,False
+AP,54,antiplasmin,"AP (abbreviation) means ""performed"" in the context provided, which is likely referring to an action or procedure that has been completed.",False
+LF,0,lactoferrin,LF,False
+CCS,69,clear cell sarcoma,CCS,False
+AIH,8,autoimmune hepatitis,AIH,False
+CHN,36,community health nursing,CHN,False
+SA,24,sarcoidosis,"SA (abbreviation) means ""second"" in the context provided, which is likely referring to seconds or time intervals.",False
+baPWV,102,brachialankle pulse wave velocity,Bare额前动静脉压,False
+ACP,0,advance care planning,ACP,False
+LR,14,liver regeneration,"LR stands for ""Lunar"".",False
+SRT,64,simple reaction time,"SRT stands for ""Second Trigeminal Neuralgia.""",False
+UAE,45,united arab emirates,UAE,False
+EPI,5,echoplanar,EPI,False
+ES,28,enzymesubstrate,ES (28),False
+DB,139,direct bilirubin,DB (Not applicable),False
+MH,9,mental health,MH,False
+CPGs,219,central pattern generators,CPGs,False
+MC,25,meningeal carcinomatosis,MC%,False
+DWI,12,diffusion,DWI,False
+SE,67,squalene epoxidase,SE (67),False
+ACL,15,adjective check list,ACL,False
+IC,83,intermediate compartment,IC (83),False
+BER,36,base excision repair,BER,False
+ECC,110,early childhood caries,ECG,False
+APB,7,abductor pollicis brevis,APB (Apical Bifurcation),False
+NRC,68,conditioner,NRC,False
+CRF-R,188,corticotropinreleasing factor receptor,CRF-R,False
+NBS,6,nijmegen breakage syndrome,NBS,False
+PCA,50,protocatechuic acid,PCA,False
+Fc,40,ferrocene,Fibrin-Collagen (FC),False
+BV,67,bee venom,BV,False
+MN,25,micronucleus,Mn,False
+CS,190,cigarette smoking,CS,False
+fMRI,15,functional magnetic resonance imaging,fMRIs,False
+JA,180,jasmonate,J.A.,False
+DQ,60,diquat,"DQ refers to ""decreased"" in the context of 60, which is likely referring to a number or value that has been reduced by some factor.",False
+CD,90,cadaver donor,CDE,False
+FT,42,futraful,FT: Femtosecond,False
+PS,5,palmazschatz,PS,False
+MCA,48,multiple correspondence analysis,MCAB,False
+OS,65,overshoot,OS,False
+TGM,58,transgenic mouse,TGM (treatment group mean),False
+CSN,38,corticospinal neurons,Chest Surface Normal,False
+NG,45,nuclear grade,NG,False
+i.c.,238,after intracerebral,i.d.,False
+EE,172,encapsulation efficiency,EE,False
+APL,98,abductor pollicis longus,APL,False
+CRT,8,cranial radiation,CRT,False
+NV,4,per unit volume,N/A,False
+MC,32,mesangial cell,"MC stands for ""Millions.""",False
+ESC,7,esophageal squamous cell carcinoma,ESC,False
+CRF-R,47,crf receptor,CRF-R,False
+RII,39,type ii receptor,R.I.I.,False
+MA,61,meglumine antimoniate,MMA,False
+MHC,8,class i and class ii major histocompatibility,Homo Immunoglobulin Class H,False
+Lp,0,legionella pneumophila,Lp,False
+SH,6,sinus histiocytosis,SH (Not Applicable),False
+rFSH,118,recombinant fsh,rFSH,False
+CA,50,conversation analysis,Celsius,False
+WDTC,13,welldifferentiated thyroid carcinoma,WDTC,False
+IPS,340,ipsapirone,IPS,False
+NLSs,77,nuclear localization sequences,NLSs,False
+GMS,48,gomori methenamine silver,GMS,False
+BLI,42,vivo bioluminescence imaging,BLI,False
+AI,13,acute ileus,AI,False
+ART,6,antiretroviral treatment,ART,False
+BII,14,billroth ii,BII,False
+VNS,39,vagus nerve stimulation,Vigilant Non-Surgical System,False
+TCI,36,temperament and character inventory,TCI,False
+CLO,18,cod liver oil,CLO,False
+dpp,75,decapentaplegic,dpp,False
+ETEC,8,enterotoxigenic escherichia coli,ETEC,False
+BCL1,108,b cell leukemia,Bcl-2,False
+CH,103,chronic hypoxia,CH (context: 103),False
+CFs,47,cardiac fibroblasts,CFs,False
+PFs,107,protection factors,PFs,False
+CD,75,cytosine deaminase,"CD is an abbreviation for ""Cerebrovascular Disease.""",False
+IT,164,intratracheal instillation,IT,False
+CBT,20,childhood brain tumors,CBT,False
+HC,3,hemicrania continua,HC,False
+SE,204,subendothelium,SE (204),False
+MD,95,macula densa,MD,False
+MTS,27,testing system,MTS,False
+SD,146,sleep disorders,SD (Systolic Dose),False
+OH,12,orthostatic hypotension,Oxygen,False
+cat,158,catalase activity,cat,False
+OS,40,core oligosaccharide,OS,False
+HSL,194,hormonesensitive lipase,HSL,False
+HSS,27,homospermidine synthase,HSS,False
+L1,90,major,L1,False
+SF,32,sham feeding,SF (Systolic Fatty),False
+CCC,69,clear cell carcinoma,Corticosteroid Calcium Channel Blocker,False
+RME,112,receptormediated endocytosis,RME (Retinopathy of Prematurity),False
+DLB,18,dementia with lewy bodies,Dilation and Bleeding,False
+TFTs,47,thyroid function tests,TFTs,False
+MPM,28,minor psychiatric morbidity,MPM,False
+EPS,4,encapsulating peritoneal sclerosis,EPS,False
+AIS,90,abbreviated injury scale,AIS,False
+BP,19,bipolar,No expansion needed.,False
+AR,110,acute rejection,"AR stands for ""Acute Respiratory Distress Syndrome.""",False
+DAB,150,days after birth,DAB,False
+FCR,91,feed conversion ratio,FCR,False
+IT,134,immune tolerance,IT,False
+CF,20,crevicular fluid,CF,False
+CA,109,cerebral atrophy,CA,False
+VNT,54,virus neutralization test,VNT,False
+CTM,87,ct myelography,CTM,False
+E(a),89,activation energies,E(a),False
+AL,17,assisted living,AL,False
+ST,95,stsegment depression,"ST expands to ""St""",False
+GP,46,genetic programming,G.P.,False
+SP,105,plate,"SP (abbreviation) means ""peripheral"" in the context provided, which likely refers to peripheral nerve function or distribution.",False
+beta,107,stiffness index,β,False
+HDP,6,hypertensive disorders of pregnancy,Hypoproteinemia,False
+EG,17,embryonic germ,EGB,False
+UES,5,upper esophageal sphincter,U.S. ES,False
+ai,160,axonal injury,ai (abbreviation),False
+FT,15,fat thickness,Ft,False
+DAB,371,days after birth,DAB,False
+DD,184,disc diameters,DD,False
+JM,4,juxtamedullary,JM,False
+HCM,7,hypertrophic,HCM,False
+DSRS,53,distal splenorenal shunt,DSRS,False
+I/M,0,intimalmedial,I/M,False
+PET,52,functional,PET,False
+SCID,126,severe combined immune deficiency,SCID,False
+ERP,83,effective,ERP,False
+LF,555,lateral funiculus,"LF stands for ""Lactate Fibrinogen.""",False
+MSR,168,monosynaptic,MSR,False
+MT,34,motor threshold,MT,False
+ED,14,erectile dysfunction,ED,False
+CPV,62,plasma volume,CPV,False
+SD,82,male spraguedawley,SD (Systolic Diastolic),False
+FPs,135,family physicians,FPGs,False
+MA,224,monoamine,MA,False
+PN,14,pronuclei,PN (Not Provided),False
+SB,46,single bond,"SB (abbreviation) stands for ""Systolic Blood Pressure.""",False
+bZIP,129,basic leucine zipper,bZIP,False
+PLA,151,polylactic acid,PLA,False
+CTX,187,chemotaxis,CTX,False
+AAS,53,atomic absorption spectrometry,AAS,False
+Rh,48,rhesus,Rh,False
+NSTs,4,nerve sheath tumors,NSTs,False
+BEI,194,binary ethylenimine,BEI,False
+CP,172,cold pressor,CP,False
+PUs,139,polyurethanes,PUs,False
+Ki-67,46,proliferation marker,Ki-67,False
+PF,44,photofrin,%44,False
+NRC,14,national research council,NRC,False
+HA,56,hemagglutination assay,Hemoglobin,False
+NS,10,normal serum,NS,False
+BE,85,butoxyethanol,"BE stands for ""be"".",False
+HP,34,hewlettpackard,HP,False
+CC,107,conventional cholecystectomy,CC - Centrifugal Coagulation,False
+GP,59,platelet glycoprotein,GP (General Practitioner),False
+BE,74,base excess,"BE stands for ""Bleeding.""",False
+PTs,26,physical therapists,PTs,False
+AIS,66,adolescent idiopathic scoliosis,AIS,False
+OP,209,osteoporotic,OP - Opioid,False
+EMS,93,electrophoretic mobility shift,EMS,False
+PSA,238,biochemical,PSA,False
+ASV,1,aneurysm of sinus of valsalva,ASV,False
+EA,4,epidural anaesthesia,EAT,False
+PIs,107,protease inhibitors,PIs,False
+TST,48,total sleep time,TST,False
+DTC,79,differentiated thyroid cancer,DTC,False
+SI,50,silent ischemia,%50,False
+AIS,134,acute ischemic stroke,AIS,False
+SR,96,sustained responders,"SR stands for ""Second Revolution.""",False
+PEM,70,peritoneal exudate macrophages,PEM,False
+CTC,108,ct cisternography,CTC (108),False
+SRS,2,scoliosis research society,SRS,False
+GC,187,gliomatosis cerebri,"GC stands for ""Gastrointestinal.""",False
+BMV,188,brome mosaic virus,BMV,False
+AAM,0,aggressive angiomyxoma,AAM,False
+MACS,60,cell sorter,MACS,False
+ERT,74,external irradiation,ERT,False
+RFC,0,replication factor c,RFC,False
+OCT,14,optical coherence tomography,OCT,False
+MID,192,important difference,MID,False
+XAS,17,xray absorption spectroscopy,XAS (X-ray Absorption Spectroscopy),False
+HAs,71,hearing aids,HAs,False
+FAO,20,food and agriculture organization of the united nations,FAO,False
+BO,107,bronchiolitis obliterans,B.O.,False
+Sm,155,schistosoma mansoni,Sm,False
+NPCs,55,neural progenitor cells,NPCS,False
+ST,6,standard therapy,"ST (abbreviation) means ""six"" in biomedical contexts.",False
+AC,49,aortic constriction,C,False
+AA,14,aplastic anemia,AA,False
+TS,132,total solids,TSH,False
+LD,22,longissimus dorsi,L-dopa,False
+MT-MMPs,0,membranetype matrix metalloproteinases,MT-MMPs,False
+CRD,102,cysteinerich domain,CRD,False
+Ti,31,t cell antigen receptor,TI,False
+CHA,116,ncyclohexyl adenosine,Chest Pain Assessment,False
+CS,110,campaniform sensilla,CS,False
+tHcy,43,total homocysteine,T-Hcy,False
+OL,278,oral leukoplakia,Olivine,False
+PT,0,percutaneous tracheostomy,PT,False
+TD,177,temporal difference,TD - Time Domain Decomposition,False
+PK,145,proteinase k,PK: Potassium,False
+GB,57,generalized born,GB: Gram Negative,False
+hnRNA,3,heterogeneous nuclear rna,hnRNA,False
+KI,272,karnofsky index,KI,False
+OF,55,osteitis fibrosa,OF (Oxygen Fractionation),False
+MCF-7,6,breast adenocarcinoma,MCF-7,False
+RCA,5,root cause analysis,RCA,False
+PU,142,proteinuria,PU (Pulmonary),False
+HOCs,18,hydrophobic organic compounds,HOCs,False
+VS,221,viridans streptococci,Vital Signs,False
+ALS,24,advanced life support,ALS,False
+OAD,38,obstructive airways disease,OAD (0),False
+EC,33,esophageal cancer,"EC (abbreviation) means ""ec"" in English.",False
+RAP,76,receptorassociated protein,Rap,False
+TG,65,thioglycollate,%TG,False
+GA,86,georgia,Gastric Acid,False
+PMNs,221,phrenic motoneurons,PMN,False
+HIV,22,human immunodeficiency,HIV,False
+GG,48,guar gum,"GG is an abbreviation for ""gigantic,"" which refers to something that is very large or enormous in size. In the context provided, it likely means something extremely large or gigantic.",False
+ear,117,early asthmatic response,Ear,False
+CIT,68,conventional insulin treatment,CIT,False
+URS,7,ureteroscopy,Urs,False
+APs,30,anterior pituitary glands,APs,False
+CTX,75,cardiotoxin,CTX,False
+PTX,18,parathyroidectomized,PTX (Phosphatidylinositol),False
+con,56,concentric,C,False
+uNK,0,uterine natural killer,uNK,False
+SR,261,sinus rhythm,SR (Surgical Resection),False
+ACH,15,arkansas childrens hospital,ACH,False
+LVSI,25,space invasion,LVEF,False
+KO,49,knockout mice,KO,False
+PVR,115,residual urine volume,PFR,False
+MPS,97,mononuclear phagocyte system,MPS,False
+PK,45,plasma potassium,PK: Potassium,False
+Gal,25,galactose,GAL,False
+rt-PA,4,recombinant tissuetype plasminogen activator,rt-PA,False
+GALT,4,galactosephosphate uridyl transferase,GALT,False
+ADs,2,antidepressants,ADs,False
+AMS,9,acute mountain sickness,AMS,False
+FALS,140,forward angle light scatter,FALS,False
+PG,52,pathological gambling,Pregnancy,False
+SP,97,seminal plasma,SP (sp),False
+WT,149,wildtype controls,WT,False
+PCS,28,portacaval shunted,PCSK,False
+CDT,49,cystic dysplasia of the testis,CTD,False
+PC1,13,polycystin,PC1,False
+FB,0,flexible bronchoscopy,FB,False
+CEC,109,chloroethylclonidine,CEC,False
+BP,7,bacterial pneumonia,100%,False
+Caco-2,55,human colon adenocarcinoma,Caco-2,False
+FM,73,fish meal,FM (Folic Acid),False
+ISF,92,isosafrole,ISF,False
+IDDs,20,iodine deficiency disorders,IDDD,False
+PRs,96,pregnancy rates,PRs,False
+CHD,6,chronic hemodialysis,CHD,False
+PMO,176,postmenopausal osteoporosis,PMO,False
+DLE,206,discoid lupus erythematosus,DLE,False
+RAG,21,rat male accessory glands,"RAG (Retinoblastoma, Acute)",False
+PNA,122,postnatal age,PNA,False
+CaM,55,cacalmodulin,Caspase-Meaning: Caspase-Meaning: CaM Expansion: C-AMP-Dependent Protein Kinase,False
+GSE,92,genetic suppressor element,GSE,False
+Caco-2,72,colon carcinoma,Caco-2,False
+AP,120,antipyrine,APx,False
+PB,56,polar body,%PB,False
+EMS,130,electrophoretic mobility shift,EMS (Emergency Medical Services),False
+HME,52,human monocytic ehrlichiosis,HME,False
+Rd,0,rubredoxin,Rd,False
+RFs,0,rheumatoid factors,RFs,False
+ME,33,medical examiner,"ME stands for ""me"" in biomedical contexts, which likely refers to a measurement or parameter used in medical research and clinical studies.",False
+GSH,138,glutathione content,GSH (Green's Function),False
+RCTs,0,randomized controlled clinical trials,RCTs,False
+OT,109,olfactory tubercle,OT,False
+CA,84,assay,C,False
+FET,78,fluorescence energy transfer,FET,False
+NIS,38,nationwide inpatient sample,NIS,False
+BOP,7,nnitrosobisoxopropylamine,BOP,False
+FH,86,favorable histology,FHR,False
+PSP,40,progressive supranuclear palsy,PSP,False
+mu,12,attenuation coefficient,μ,False
+GT,134,granulation tissue,GT (Growth Time),False
+TCL,3,transverse carpal ligament,TCL,False
+MLF,133,medial longitudinal fasciculus,MLF,False
+DT,62,desmoid tumor,DT,False
+MAL,113,medullary thick ascending limb,MALS,False
+CR1,37,first complete remission,CR1 (Cerebrospinal Fluid Receptor 1),False
+CV,52,closing volume,CVP,False
+CTZ,202,chlorothiazide,"CTZ is an abbreviation for ""Chest Transcatheter Valve Replacement.""",False
+CII,39,collagen type ii,CII,False
+DO,103,hlado,D.O.,False
+LDH,90,dehydrogenase level,Lactate Dehydrogenase,False
+RP,35,resting pressure,"RP stands for ""Recurrent Paralysis.""",False
+EIA,82,exerciseinduced anaphylaxis,EIA,False
+DS,88,dermatan sulfate,"DS stands for ""Dose.""",False
+FBC,55,full blood count,"FBC (for ""Fasting Blood Glucose"")",False
+GM,51,gastric mucosa,GMR,False
+DON,16,dissolved organic nitrogen,"DON is an abbreviation for ""Dopamine Neuroleptic Monotherapy.""",False
+NPM,48,npyrenylmaleimide,NPM,False
+MTP,81,medical termination of pregnancy,MTP,False
+NS,55,neck suction,NS,False
+CR,35,circadian rhythm,CR 35,False
+MD,157,mixed dementia,MD,False
+DA,113,displaced abomasum,DA - Day Antigen,False
+AN,52,areca nut,"AN (abbreviation) refers to ""Ankle.""",False
+CR1,232,complement receptor,CR1 (Cysteine-rich 1),False
+PCB,18,paracervical block,PCB,False
+PTs,162,prothrombin times,PTs,False
+EB,55,ethylbenzene,E.B.,False
+LPO,118,lobus parolfactorius,LPO,False
+L3,10,infective larvae,L3,False
+FVR,3,feline viral rhinotracheitis,FVR,False
+HMM,8,hexamethylmelamine,HMM,False
+KS,135,kolmogorovsmirnov,Ks,False
+PB,90,prussian blue,%PB,False
+RB,209,rebreathing,RBC,False
+CD,76,crohns disease,CD,False
+C2,68,second component,C2,False
+ES,92,endometrial stromal,ES (92),False
+PMP,3,phenylmethylpyrazolone,PMR,False
+WN,120,white noise,WNT,False
+LA,0,laparoscopic adrenalectomy,LA,False
+HAE,19,hepatic arterial embolization,HAE,False
+PMF,40,pulsed magnetic fields,PMFE,False
+IC,15,infection control,IC,False
+BD,48,body dissatisfaction,"BD stands for ""Bleeding Disorder.""",False
+MSG,7,monosodium lglutamate,MSG,False
+FEN,19,fenoterol,FEN,False
+UN,37,undernourished,UN,False
+HPV,68,human papillomavirus infection,HPV,False
+RD,24,raphe dorsalis,"RD stands for ""Recurrent Denial.""",False
+Kt/V,60,urea clearance,Km/V,False
+CK,80,creatine kinase activity,CK (Cystatin),False
+HT,87,high threshold,HCT,False
+MCU,114,micturating cystourethrography,MCU,False
+Emax,147,maximum contraction,EMAX,False
+AIDS,10,acquired immunodeficiency,AIDS,False
+SS,38,social support,SS,False
+CPR,98,clinical pregnancy rate,CPR,False
+HR,268,histamine release,HR,False
+JP,106,juvenile polyposis,JP,False
+CP,161,cysteine proteinase,CP: Cardiopulmonary (C-P),False
+Dol-P,100,dolichyl phosphate,Dol-P,False
+LT,13,lowthreshold,"LT stands for ""Lactate.""",False
+pT,84,tumor stage,pT,False
+15d-PGJ(2),140,deoxydeltaprostaglandin j,15d-PGJ(2),False
+DZ,130,dizygotic twins,DZ,False
+Km,165,michaelis constants,Km,False
+IU,81,intermediate uveitis,IU,False
+NFA,64,niflumic acid,NFA,False
+HIG,109,human immunoglobulin,HIG,False
+M(r),83,molecular masses,r(83),False
+HS,29,hindlimb suspension,HS,False
+PTB,119,preterm birth,PTB,False
+RI,31,reperfusion injury,R.I.,False
+OVX,118,oophorectomized,Ovulation Stimulating Hormone (OVX),False
+ID,90,isotope dilution,ID,False
+FRC,24,functional residual capacity,FRC,False
+PCA,30,passive cutaneous anaphylaxis,PCA,False
+NPL,4,linkage analysis,NPL,False
+KLH,199,keyhole limpet hemocyanin,KLH,False
+SNB,85,sentinel node biopsy,SNB,False
+MFC,58,fungicidal concentrations,MFC,False
+CC,165,cervical cancer,"CC means ""centuries"" in biomedical contexts.",False
+LP,94,linear programming,LP (Lipid Profile),False
+SPD,33,storage pool disease,SPD,False
+GDPs,3,general dental practitioners,Gross Domestic Product Sizes,False
+TAFIa,119,fibrinolysis inhibitor,TAFIa (tumor-associated factor inhibitor),False
+AEC,77,absolute eosinophil count,AEC,False
+hH1,38,na channel,hH1,False
+EA,27,ethyl acrylate,EAT,False
+PDT,12,percutaneous dilatational tracheostomy,PDT,False
+MHC-I,126,major histocompatibility complex class i molecules,MHC-I (Myk-Chain-I),False
+PSP,76,polystyrene particles,PSP,False
+ESRD,6,renal disease patients,ESRD,False
+BU,50,bromouracil,BU (50),False
+SC,29,schlemms canal,"SC (abbreviation) means ""second chance"" or ""recovery.""",False
+PT,42,pertussis toxoid,PT,False
+TRs,125,terminal repeats,TRs,False
+TL,26,thyroid lymphoma,TL,False
+CBA,61,binding activity,CBA,False
+S9,104,metabolic activation,S9 (systolic blood pressure),False
+MTs,17,metallothioneins,MTs,False
+IVM,94,vitro maturation,IVM (International Working Memory),False
+GM,53,gluteus medius,GMR,False
+HLA-DR,48,human leukocyte antigen,HLA-DR,False
+i.pl.,260,intrapleural,"i.pl. means ""in pounds"" in English.",False
+ITE,17,intheear,ITe,False
+GA,135,glatiramer acetate,Gastric Acid,False
+RANKL,18,receptor activator of nfkappab ligand,RANKL,False
+PCD,5,plasma cell dyscrasia,PCD,False
+MVD,2,mitral valve disease,MDV,False
+USI,19,ultrasound investigation,USI,False
+ERA,42,ecological risk assessment,ERA,False
+baPWV,13,brachialankle pwv,Bare额前动静脉压,False
+ST,112,shortterm,"ST stands for ""Stent.""",False
+CMN,0,congenital mesoblastic nephroma,CMN,False
+VB,147,vertebral body,VB (Vitamin B),False
+IC50,93,inhibition of protein synthesis,IC50,False
+RRP,59,readily releasable pool,RPP,False
+CH,178,concentric hypertrophy,CH (context: 178),False
+CR,46,constant routine,"CR is an abbreviation for ""Cerebrovascular Reperfusion.""",False
+US,69,sonographic,US,False
+OPs,13,organophosphate pesticides,OPs,False
+PRR,176,prolinerich region,PRR,False
+BM,22,breast milk,BMP,False
+TMs,34,tropomyosins,TMS,False
+OCL,25,osteoclast,OCL,False
+FLIM,59,fluorescence lifetime imaging microscopy,FLIM (59),False
+MAP,0,mycobacterium avium subspecies paratuberculosis,MAP,False
+ER,65,extraction ratio,"ER (abbreviation) means ""E.R."" in English, which stands for Emergency Room.",False
+TGB,9,tiagabine,TGB,False
+AP,116,apomorphine,AP (abbreviation) - Perfusion (context): 116,False
+CI,60,cationindependent,Celsius,False
+CA,82,choanal atresia,CA,False
+UT,23,untrained,Urine,False
+CE,1,carpentieredwards,C,False
+PEMT,33,phosphatidylethanolamine nmethyltransferase,PEMT,False
+WCH,164,womens and childrens hospital,WCH,False
+PMMA,58,bone cement,PMMA,False
+TFC,14,triangular fibrocartilage,TFC,False
+Rt,95,reticular,Rt,False
+ERG,157,etheragogorelated gene,ERG,False
+GTN,3,gestational trophoblastic neoplasia,GTN,False
+CT,38,chronic tonsillitis,CTL,False
+ET,31,evapotranspiration,ET (Elevated Tissue),False
+PIIINP,68,procollagen iii peptide,PIPIN,False
+MS,13,magnetic source,MS,False
+LB,2,large bowel,LBP,False
+MCL,32,maximum contaminant level,MCL,False
+MAC,207,mitral annulus calcification,MAC,False
+TAT,23,tyrosine aminotransferase,TAT (Thrombopoietin Absent),False
+ACC,117,aminocyclopropanecarboxylate,ACC (Acute Coronary Syndrome),False
+AOA,82,antioxidative activity,"AAO (abbreviation) means ""Acute Coronary Artery Dissection.""",False
+MP,74,monopolar,MP,False
+HH,137,hyperhidrosis,HH,False
+FCR,147,flexor carpi radialis,FCR,False
+HV,23,high voltage,HV,False
+FI,68,fixed interval,F.I.,False
+RUL,55,right upper lobe,RUL,False
+MSCT,50,multislice computed tomography,MSCT,False
+GM,0,genetically modified,GMR,False
+PIE,107,positive inotropic effect,PIE,False
+LRT,159,likelihood ratio test,LRT,False
+ATA,29,american thyroid association,ATG,False
+MPC,129,model predictive control,MPC,False
+NL,176,normal liver,NL,False
+HAT,132,hydrogen atom transfer,HAT,False
+S2,50,extrastimulus,"S2 (abbreviation) means ""second second"" in medical contexts, referring to seconds that occur after the current time or event.",False
+sham,200,shamoperated rats,sham,False
+NLSs,19,nuclear localization signals,NLSs,False
+VE,136,virtual endoscopy,VE (Vitamin E),False
+OCs,102,organochlorine contaminants,OCs,False
+IEM,50,immunoelectron microscopic,IMC,False
+CTC,66,common toxicity criteria,CTC (Not applicable),False
+HTG,128,hypertriglyceridemia,Hypothyroidism,False
+AMR,25,antibodymediated rejection,AMR,False
+ICAM-1,66,intercellular adhesion molecule,ICAM-1,False
+MNA,35,mini nutritional assessment,MNA,False
+HPI,39,hepatic perfusion index,HPI,False
+HH,8,hypothalamic hamartoma,HH,False
+ICV,215,intracranial volume,ICCV,False
+SBC,107,superficial bladder cancer,SBCT,False
+RCTs,52,randomized controlled trials,RCTs,False
+AD,104,apparent digestibility,"AD (abbreviation) means ""Adenosine"" in biomedical contexts, which is an adenosine nucleotide that plays a role in cellular signaling and metabolism.",False
+MH,3,malignant histiocytosis,MH,False
+PML,1,promyelocytic leukemia,PML,False
+BC,108,bronchoconstriction,BC (108),False
+PD,56,platelet deposition,PD,False
+SR,194,stratum radiatum,"SR stands for ""Systolic Respiration Rate.""",False
+CP,30,chronic pancreatitis,CPR,False
+DU,105,duodenal,DU (Dose Units),False
+SCM,42,split cord malformation,SCM,False
+Fa,325,fraction absorbed,Fa,False
+AE,106,anion exchange,"AE (abbreviation) means ""106"" in the given context.",False
+4-OHA,97,hydroxyandrostenedione,4-OH-AZA,False
+ORs,68,olfactory receptors,ORs,False
+VCI,185,vascular cognitive impairment,VCI,False
+AT,111,antithrombin,"AT (abbreviation) refers to ""At"" in English, which is used as an abbreviation for ""at."" In the context provided, it appears to be referring to ""at"" or ""in,"" likely in relation to time or location. Without more",False
+Pr,64,pregnant,Percutaneous,False
+FM,52,feather meal,FMRQ,False
+ARV,1,avian reovirus,ARV,False
+EPIC,38,european prospective investigation into cancer and nutrition,EPIC,False
+CT,46,closure time,CTL,False
+SPTs,44,skin prick tests,STIs,False
+SEM,128,scanning electron micrographs,SEMI,False
+MA,112,microagglutination,MA: Methyl A,False
+pt,4,plastid,pt - percutaneous,False
+TC,15,thyroid carcinoma,TC (15),False
+Rmax,58,removal rate,Rmax,False
+CT,12,conventional treatment,C T,False
+PPP,25,primary proliferative polycythaemia,PPP,False
+MI,74,myometrial invasion,MI (74),False
+SM,45,streptomycin sulfate,SM: %45,False
+NT,72,nterminal,N/A,False
+PPL,110,posterior probability of linkage,PPLO,False
+SLPs,92,slayer proteins,SLPs,False
+T4,30,locally advanced,T4,False
+HH,5,hereditary haemochromatosis,HH,False
+CML,54,chronic myelogenous leukaemia,CML,False
+DCI,16,delayed cerebral ischemia,DCI,False
+MOF,90,multiple organ failure,Molecular Oxygen Fixation,False
+IA,90,insulin antibodies,"I do not recognize the abbreviation ""IA"" or its context in the provided information. It appears to be an unknown acronym or abbreviation that is not related to any specific field of study, medical practice, or health-related terminology. Without more context about what",False
+BD,52,base deficit,BD (52),False
+T1,91,first twitch,T1,False
+DDE,93,ethylene,DDE,False
+CM,9,center of mass,C M,False
+AM,85,alternative medicine,AM: 85,False
+CRF,93,continuous reinforcement,CRF,False
+AI,48,aortic insufficiency,AI,False
+DNP,30,dynamic nuclear polarization,D.N.P.,False
+PR,100,partial regression,"PR stands for ""peripheral.""",False
+HUS,138,hemolytic uremic syndrome,HUS,False
+GT,114,glucuronosyltransferase,GT (Growth Time),False
+Ah,169,aromatic hydrocarbon,A,False
+MFC,29,microbial fuel cell,MFC,False
+CH,140,cardiac hypertrophy,CH (context: 140),False
+CS,44,calf serum,CS,False
+CDH,124,congenital dislocation of the hip,CDH,False
+LST,1,leishmanin skin test,LST,False
+PG,10,pemphigoid gestationis,Pregnancy,False
+RP,135,reaction product,"RP stands for ""Recurrent Paralysis.""",False
+PN,10,partner notification,PN (Not Applicable),False
+SH,26,hypotension,SH (Not applicable),False
+BMs,131,bowel movements,BMs,False
+CF,76,chronic fatigue,CF,False
+TLE,41,temporal lobe epilepsy,TLE,False
+CS,8,clinical supervision,CS,False
+PML,125,posterior mitral leaflet,PML,False
+Ki-67,49,proliferation marker,Ki-67,False
+ICS,72,intracellular space,ICSI,False
+TIBC,96,total ironbinding capacity,%bilirubin,False
+RI,149,renal insufficiency,"RI stands for ""Recurrent Infection.""",False
+PCT,90,perfusion ct,%90,False
+CD,2,carbidopa,CDE,False
+BD,41,brownian dynamics,"BD: By definition, BD stands for ""Bilateral Deficiency.""",False
+HNA,62,higher nervous activity,HNA,False
+PL,103,polyllysine,"PL stands for ""Plasma.""",False
+CN,10,cochlear nuclei,CNS,False
+SGS,16,subglottic stenosis,SGS,False
+ALP,57,alkaline,ALP (Alkaline Phosphatase),False
+pQCT,87,peripheral quantitative computed tomography,pQCT (PQCT),False
+FR,178,firing rate,FR: Frenulum,False
+MA,61,microagglutination,MMA,False
+CP,110,classical pathway,"CP is an abbreviation for ""Cerebral Palsy,"" which refers to a group of motor and sensory disorders that affect movement, posture, and coordination in the brain. The number 110 likely represents a specific case or instance within the broader",False
+HTLV,14,human t lymphotropic virus,HTLV,False
+DH,121,ductal hyperplasia,DHEA,False
+Tc,32,cell cycle,TC,False
+CPM,174,chlorpheniramine maleate,CPM,False
+DA,3,diagnostic accuracy,DA: Daily Assessment,False
+IAA,3,ileoanal anastomosis,IAA,False
+cPCR,11,competitive pcr,cPCR,False
+DBH,137,dopaminebetahydroxylase activity,DBH,False
+PB,2,poissonboltzmann,No expansion needed.,False
+IAA,56,ileoanal anastomosis,IAA,False
+TCD,35,transcranial doppler ultrasonography,Transcranial Doppler Technology,False
+ID,116,iodine deficiency,ID,False
+BER,38,base excision repair,BER,False
+CSI,43,craniospinal irradiation,CNS,False
+MON,132,monensin,Monsuesin,False
+GON,23,glaucomatous optic neuropathy,Gon,False
+PSY,48,psyllium,PSY,False
+PVE,53,plasma volume expansion,PVE,False
+FP,37,floor plate,FP (for),False
+CS,136,corticospinal,CS,False
+RI,105,radioisotope,"RI stands for ""Recurrent Infection.""",False
+ST,30,synovial tissues,"ST (abbreviation) means ""to sleep"" in English.",False
+Act,169,actinorhodin,Act,False
+mACh,203,muscarinic acetylcholine,mACh,False
+AOD,7,alcohol and other drug,AOD,False
+OT,30,operating theatre,OT (ot),False
+PQ,84,plastoquinone,PQ,False
+LTS,2,longterm survival,LTS,False
+EDTA,7,ethylene diamine tetraacetic acid,EDTA,False
+NTB,0,netobimin,NTB,False
+SLL,151,small lymphocytic lymphoma,SLL,False
+LCIS,24,lobular carcinoma in situ,LCIS,False
+TRF,38,terminal restriction fragment,TRF (trifluorothymidine),False
+CAV,7,cardiac allograft vasculopathy,CV,False
+DCIS,125,intraductal carcinoma,DCIS,False
+CTS,1,circadian timing system,CTS,False
+VVI,1,ventricular,VVI (Vitamin K Inhibitor),False
+TLS,32,translesion dna synthesis,TLS,False
+MSSA,231,methicillinsensitive,MSSA,False
+DSC,54,differential scanning calorimeter,dsc,False
+HC,14,horizontal semicircular canal,HC (14),False
+WHO,69,grade iii,WHO,False
+ST,173,sequence type,"ST (abbreviation) means ""Stent"" in biomedical contexts.",False
+TFL,95,tensor fasciae latae,TFL,False
+CE,86,cold exposure,C,False
+FA,63,fibrosing alveolitis,F.A.,False
+TG,36,fc receptors for igg,Tg,False
+MLA,109,mouse lymphoma assay,MLA,False
+VBS,17,vertebrobasilar system,VBS,False
+GCl,13,chloride conductance,GCl,False
+VT,32,ventilation tube,VT stands for Ventricular Tachycardia.,False
+VE,102,vascular endothelial,VE (Vitamin E),False
+MA,15,monoamine,MA,False
+SVT,147,superficial vein thrombosis,STL,False
+RR,16,relative recovery,R.R.,False
+EIS,75,electrochemical impedance spectroscopy,EIS (electrocardiogram),False
+CT,0,congenital toxoplasmosis,CT,False
+MLV,11,multilamellar liposomes,MLV (Molecular Lactate Variance),False
+AIS,38,acute ischaemic stroke,AIS,False
+i.v.,92,administered intravenously,i.v.,False
+MAL,36,myelin and lymphocyte protein,MAL,False
+SA,6,status asthmaticus,"SA (abbreviation) means ""secondary"" in biomedical contexts, referring to additional functions or roles that may be performed by an organ or system after its primary function has been completed.",False
+FC,90,frontal,"FC (for ""Fetal Cell"")",False
+SER,154,smooth endoplasmic reticulum,SER,False
+cDNA,14,complementary,cDNA,False
+IT,43,ca current,IT,False
+BCR,249,receptor complex,BCR,False
+ROP,106,retinopathy of prematurity,ROPS,False
+UP,48,universal precautions,"UP stands for ""Urine.""",False
+ECA,34,electrical control activity,ECG,False
+PB,148,poissonboltzmann,%PB,False
+LS,79,laparoscopic surgery,LS: Luminance Scale,False
+CS,64,clinical score,CSP,False
+MV,104,megavoltage,mV,False
+WG,71,working group,WG,False
+BFU-E,16,erythroid progenitor cells,Fibroblasts from Unstimulated Erythrocytes,False
+SAP,25,serum alkaline phosphatase,SAP,False
+BB,72,brain,BPM,False
+MHV,136,middle hepatic vein,MHV,False
+SP,90,systolic pressure,"SP is an abbreviation for ""Systolic Pressure"".",False
+AC,57,anticoagulation,AC (abbreviation),False
+TT,59,thrombolytic therapy,TT,False
+HI,83,hearingimpaired,"HI stands for ""Heart Rate.""",False
+VA,12,ventriculoarterial,VA,False
+TN,94,tibial nerve,TN,False
+ERCP,85,endoscopic retrograde cholangiopancreatography,ERCP,False
+C/N,154,contrasttonoise,C/N,False
+HFA,11,hypoglossalfacial nerve anastomosis,HFA,False
+MMO,58,methane monooxygenase,MMO,False
+HLA-DR,2,human leukocyte antigen,HLA-DR,False
+SI,13,stress incontinence,SI (13),False
+NSI,22,needlestick injury,NSI,False
+NB,250,neuroborreliosis,N.B.,False
+HIS,69,health interview survey,HIST,False
+AGC,76,atypical glandular cells,AGC,False
+DMS,41,dimethyl sulfide,DMS,False
+OHT,15,orthotopic heart transplantation,OHT (0),False
+CPs,42,capsid proteins,CPs,False
+SIS,1,impingement syndrome,SIS,False
+PG,180,cartilage proteoglycan,Pregnancy,False
+IF,156,immunofixation,IF 156,False
+LF,88,low flow,"LF stands for ""Lactate Fibrinogen.""",False
+one,61,bleeding,1,False
+PNS,14,paraneoplastic neurological syndromes,PNX,False
+NCs,122,nucleated cells,NCs,False
+ADE,164,antibodydependent enhancement,"ADE (abbreviation) means ""Ankle Dorsiflexor"" in biomedical contexts.",False
+UW,45,university of wisconsin,UW,False
+UBC,56,urinary bladder cancer,UBC,False
+MWD,100,molecular weight distribution,MWD,False
+CD,54,coronary diameter,CD,False
+MN,7,mental nerve,MN,False
+ACT,9,adrenocortical tumors,ACT,False
+SF-36,101,shortform,Satisfaction Score,False
+SEM,99,structural equation modelling,SEM,False
+ER,44,emergency room,"ER (abbreviation) means ""E.R."" in English, which stands for Emergency Room.",False
+CEC,15,capillary electrochromatography,CEC,False
+MIR,40,midinfrared,MIR,False
+TC,149,tubocurarine,TC (149),False
+LRR,121,loss of righting reflex,LRR,False
+NJ,140,neighbourjoining,NJ,False
+OJ,161,orange juice,OJ,False
+NAC,121,nacetyl cysteine,N/A,False
+CA,37,catecholaminergic,CA,False
+DCI,0,decompression illness,DCI,False
+ART,8,tachycardia,ART,False
+Emax,72,maximal effect,EMAX,False
+Dmax,187,maximum diameter,Dmax (D for Daily Max),False
+Jv,125,fluid reabsorption,Jv,False
+VSV-G,15,vesicular stomatitis virus glycoprotein,VSV-G,False
+i.v.,89,intravenous injection,i.v.,False
+CPs,4,chlorophenols,CPs,False
+LSC,193,least significant change,LSC,False
+VC,20,vascular calcification,VC,False
+SVT,138,supraventricular,STL,False
+MFD,178,mandibulofacial dysostosis,MFD,False
+MCF-7,208,human breast carcinoma cells,MCF-7,False
+CS,272,corn silage,CS,False
+FF,61,feeding,F.F.,False
+RP,60,reversedphase,"RP stands for ""Recurrent Paralysis.""",False
+HPFH,152,hereditary persistence of fetal haemoglobin,HPFH,False
+AlF4-,154,fluoroaluminate,AlF4-,False
+Tx,11,transplanted,TX,False
+LN,13,lupus nephritis,LN,False
+CT,79,collecting tubule,CTL,False
+VG,85,vein grafts,VG,False
+MMP-8,30,collagenase,MMP-8,False
+ARI,17,acute respiratory insufficiency,"ARI (abbreviation) means ""Anatomical Infrared"" in biomedical contexts.",False
+P/S,51,fatty acid ratio,PS/SP,False
+UV,122,umbilical vein,Ultraviolet,False
+HB,54,bodies,Hemoglobin,False
+THAM,14,tromethamine,THAM,False
+H-7,45,isoquinolinesulphonylmethylpiperazine,H-7,False
+VT,109,vocational training,VT stands for Ventricular Tachycardia.,False
+AP,11,absolute pitch,"AP (abbreviation) means ""per second"" in biomedical contexts.",False
+SMA,9,superior mesenteric,SMA,False
+PGST,134,placental glutathione stransferase,PGST (Prostate Gland Secretion Transcription Factor),False
+SMA,41,superior mesenteric arterial,SMA,False
+REC,154,recovery,"REC stands for ""Recurrent.""",False
+BOS,30,base of support,BOS,False
+ITT,14,intenttotreat,ITT,False
+MCH,109,maternal and child health,MCH,False
+CR,25,cockroach,CR 25,False
+CFS,15,chronic fatigue syndrome,CFS,False
+OC,11,oral candidiasis,OC (Osteoclast),False
+BA,60,benzamide,BPM,False
+PRE,164,positive regulatory element,P.R.E.,False
+MDT,66,multidisciplinary team,MDT,False
+CPN,36,common peroneal nerve,CPN (36),False
+GTR,53,gross total resection,GTR,False
+PRR,70,postreplication repair,PRR,False
+CPK,15,creatinephosphokinase,CPK,False
+AGS,2,alagille syndrome,AGS,False
+MEM,18,mitochondrial encephalomyopathy,"MEM stands for ""Molecular Expressivity.""",False
+WMC,31,white matter changes,WMC,False
+CSE,142,convulsive status epilepticus,CSE,False
+UAE,98,united arab emirates,UAE,False
+Se,212,selenium,Se,False
+BP,100,bacterial pneumonia,100BP,False
+HPS,114,hantavirus pulmonary syndrome,HPS,False
+CS,123,central sulcus,CS,False
+VL,254,ventrolateral,VLC,False
+VDRL,83,venereal disease research laboratory test,"VDRL expansion is ""Viral Dimeric Lymphocytopenia.""",False
+SRF,33,serum response factor,SRF,False
+EUS,16,endoscopic ultrasound,EUS,False
+OCT,24,organic cation transporter,OCT,False
+ERCP,109,endoscopic retrograde cholangiopancreatogram,ERCP,False
+SGS,26,stratum griseum superficiale,SGS,False
+PFCs,11,perfluorochemicals,PFCs,False
+ENL,169,erythema nodosum leprosum,ENL,False
+PANSS,2,positive and negative syndrome scale,PANSS,False
+HS,151,bedtime,HS,False
+CFTR,51,cystic fibrosis transmembrane conductance regulator,CFTR,False
+17-OHP,24,ohprogesterone,17-OHP,False
+MLCs,96,lethal concentrations,MLCs,False
+ICP,176,immunocompromised patients,ICP,False
+NMD,77,nonsensemediated decay,NMD,False
+CT,54,chest tube,CT,False
+BDE,98,bond dissociation energy,BDE,False
+OTC,323,oxytetracycline,OTC,False
+AR,4,autosomal recessive,AR,False
+DL,74,dichotic listening,D/L,False
+MEI,34,metabolizable energy intake,MEI,False
+CNAs,10,certified nursing assistants,CNS,False
+CTP,7,ct perfusion,CTP,False
+CC,174,cholangiocarcinomas,CC - Centrifugal Coagulation,False
+OMP,42,olfactory marker protein,OMDP,False
+sFlt-1,69,soluble receptor,sFlt-1,False
+SEF,0,sclerosing epithelioid fibrosarcoma,SEF,False
+KA,11,kalaazar,Kappa,False
+EV,75,esophageal varices,"EV stands for ""Evolved.""",False
+EITB,50,blot technique,EITB (50),False
+IDD,54,insulindependent diabetes mellitus,IDD,False
+RA,77,rectus abdominis,RA,False
+PML,127,progressive multifocal leukoencephalopathy,PML,False
+AOA,115,aminooxyacetate,A.O.U.,False
+MA,56,mental age,MA,False
+EM,4,emergency medicine,EM (4),False
+CCP,13,cytochrome c peroxidase,CCP,False
+sm,143,smokers,sm-143,False
+AR,79,active recovery,AR,False
+SRT,83,simple reaction time,"SRT stands for ""Seconds to Rest.""",False
+OPV,42,orthopoxvirus,OPV = Oral Polio Vaccine,False
+BA,47,benzaldehyde,Bacillus,False
+TBPS,144,tbutylbicyclophosphorothionate,TBPS,False
+UEDVT,0,deep vein thrombosis,UDVT,False
+CPIB,152,clofibric acid,CPIB,False
+VPL,50,ventral posterior lateral,VPLO,False
+LT,96,lowthreshold,"LT stands for ""Lactate.""",False
+RPLC,19,reversedphase liquid chromatography,RPLC,False
+BB,13,broth,BB,False
+i.v.,82,intravenous injection,i.v.,False
+AC,144,allergic conjunctivitis,AC (abbreviation),False
+SRT,181,solids retention time,"SRT stands for ""Short-Term Risk.""",False
+EUS,47,endoscopic ultrasonography,EUS,False
+ER,150,external rotation,ER (abbreviation) = 150 (context),False
+EC,15,european commission,EC (15),False
+PFG,60,pulsed field gradient,PFG,False
+ICAM-1,24,intercellular adhesion molecule,ICAM-1,False
+Tc,101,transition temperatures,Tc,False
+NAG,163,nacetylglucosaminidase,NAG,False
+TD,94,total dose,TD - Time Domain Decomposition,False
+PG,67,pancreatic glucagon,Pregnancy,False
+PEs,85,phthalate esters,PEs,False
+DSP,295,daily sperm production,DSP,False
+CMA,187,mesenteric artery,CMA,False
+con,36,control trial,C,False
+PAR-2,136,proteaseactivated receptor,PAR-2,False
+HA,207,height age,HA,False
+PDA,50,potato dextrose agar,PDA,False
+RIF,273,renal interstitial fibrosis,RIF,False
+TE,148,testosterone enanthate,"TE stands for ""Therapeutic Efficacy.""",False
+MACS,31,cell sorter,MACS,False
+W/A,60,weight for age,W/A,False
+GP,1,gossypol,GP,False
+GA,125,golgi apparatus,Gastric Acid,False
+MWM,150,morris water maze,MWM (Not Applicable),False
+RCP,84,radiochemical purity,RCP,False
+CS,77,carotid stenting,CS,False
+CB,28,core biopsy,CB: Centrifugation,False
+CS,50,celiac sprue,CS,False
+SE,65,secondary erythrocytosis,SE (Not applicable),False
+SUA,151,single umbilical artery,SUA (Systolic Upper Aortic Average),False
+i.pl.,51,intraplantar,"i.pl. means ""in pounds"" in English.",False
+hGH,0,human growth hormone,HGH,False
+MA,37,microagglutination,MA,False
+ARVD,45,atherosclerotic renovascular disease,ARVD,False
+HACE,12,hepatic artery chemoembolization,HACE,False
+LDA,195,lowdose aspirin,LDA,False
+HSA,7,human salivary alphaamylase,HSA,False
+MM,134,meningococcal meningitis,MMA,False
+EAC,22,external auditory canal,ECG,False
+Gal,167,galactose,GAL,False
+VN,5,vagus nerve,VN,False
+2-DG,162,hdeoxyglucose,"2-DG (abbreviation) refers to 2-DG, which is an abbreviation for ""dextromethorphan.""",False
+BC,189,body condition,"BC (abbreviation) means ""by prescription"" in English.",False
+Neuro-2a,67,neuroblastoma cell line,N2A,False
+HRS,12,hepatorenal syndrome,HRS,False
+LE,146,lymphedema,"LE stands for ""Lethal.""",False
+exp,0,two experiments,exp,False
+BFM,18,body fat mass,BFM,False
+MDCK,20,madindarby canine kidney,MDCK,False
+T1,16,spinlattice relaxation,T1,False
+MFs,23,magnetic fields,MFs,False
+BUN,50,blood urea nitrogen,BUN,False
+HPH,26,hypoxic pulmonary hypertension,HPH,False
+Tg,46,transgene,Tg (tumor-glioma),False
+ND,103,nocodazole,ND,False
+DP,146,double product,DP (Diphenhydramine),False
+EH,3,essential hypertensive patients,EHR,False
+ETF,10,enteral tube feeding,ETF,False
+Al,36,albumin,A,False
+CS,40,cavernous sinus,CS,False
+GSV,83,great saphenous vein,GSV,False
+CD,21,cardiac denervation,CDA,False
+AIs,18,asymmetry indices,AI,False
+ALS,106,acetolactate synthase,ALS,False
+BW,64,bronchial washings,Bw,False
+CR3,285,cbi receptor,CR3 (Cysteine-rich 3),False
+HV,148,hypervariable,HV,False
+CPCs,36,choroid plexus carcinomas,CPCs,False
+TFI,43,treatmentfree interval,TFI,False
+BBS,27,bardetbiedl syndrome,BBS,False
+Hh,61,hedgehog,Hh,False
+gl,155,glucose,Glow,False
+LF,95,lipofuscin,LF (Lactate Fructose),False
+GMTs,54,geometric mean titers,GMTs (Gastrointestinal Motility Time),False
+OCT,106,optical coherence tomography,OCT,False
+LP,59,serum lipoprotein,LP (Lipid Profile),False
+MG,105,microgravity,"MG is an abbreviation for ""Milligram,"" which refers to one-thousandth of a gram.",False
+att,68,attachment site,A,False
+CT,260,countertransport,CT,False
+EDP,1,elastinderived peptides,EDP,False
+EDs,51,endocrine disrupters,EDs,False
+MSD,166,displacement,MSDS,False
+FOB,1,faecal occult blood,FOB,False
+cAMP,49,adenosine cyclic monophosphate,cAMP,False
+IFT,32,intraflagellar transport,ITF,False
+CREB,143,element binding,C-Reactive Basolateral Protein,False
+CBF,32,cerebral,Circulating Blood Flow,False
+SPD,31,schizotypal personality disorder,SPD,False
+RS,43,remote sensing,"RS stands for ""Recurrent Seizure.""",False
+DT,29,desmoid tumor,DT,False
+VEE,112,venezuelan equine encephalitis,Vee,False
+PNPase,9,polynucleotide phosphorylase,PNP,False
+PNa,43,plasma sodium,PNa,False
+BS,72,brain stem,Bachelors,False
+CD,121,choline deficiency,"CD is an abbreviation for ""Cerebrovascular Disease.""",False
+UA,41,uterine arteries,Uraquinone,False
+ED,77,endogenous depression,ED,False
+TDF,129,tenofovir,TDF,False
+STC,8,serum total cholesterol,STC,False
+TM,177,transmembrane,TM (177),False
+HL,220,human lymphocytes,HDL,False
+BT,56,brain tumors,BT (Not applicable),False
+CS,53,chinese spring,CSP,False
+GI,35,glucagon immunoreactivity,GI (Gastrointestinal),False
+DHPG,107,agonist rsdihydroxyphenylglycine,DHPG (dihydroxyphenylglycine),False
+VD,18,voiding dysfunction,VD,False
+L1,177,major,L1,False
+CCT,33,conventional ct,CCT,False
+TE,12,tracheoesophageal,"TE stands for ""Therapeutic Efficacy.""",False
+PCD,172,programmed cell death,PCD,False
+HF,349,high fat,HF,False
+ORT,22,oral rehydration therapy,ORT,False
+Ni,20,nickel,Ni,False
+GN,35,guanine nucleotides,Gn,False
+MTs,17,microtubules,MTs,False
+CFA,39,complete freunds adjuvant,CFA,False
+hGH,8,human growth hormone,GH,False
+HbS,87,sickle hemoglobin,Hemoglobin S,False
+DM,98,differentiation medium,DM,False
+PC1,151,first principal component,PC1,False
+SUA,6,serum uric acid,SUA (Systolic Upper Aortic Pressure),False
+PR,30,photoreactivation,"PR stands for ""perfusion rate.""",False
+HD,90,hodgkins,HDL,False
+IP3,72,inositol phosphate,IP3,False
+MGD,137,mean glandular dose,MGD,False
+CCP,14,cytochrome c peroxidase,CCP,False
+TC,157,transcobalamin,TC (157),False
+LP,94,link protein,LP (Lipid Profile),False
+MSSA,80,methicillinsensitive staphylococcus aureus,MSSA,False
+PCW,82,pulmonary capillary wedge,PCWP,False
+BZ,66,border zone,BZ,False
+HD,203,hemodialysis patients,HD,False
+HF,27,hypoxic fraction,Hypertension,False
+CRP,46,cardiac rehabilitation program,CRP,False
+HSP,2,hereditary spastic paraplegia,HSP,False
+BBdp,138,diabetesprone,BBDP,False
+BSI,14,blunt splenic injury,BSI,False
+RS,258,robin sequence,"RS stands for ""Recurrent Syncope.""",False
+TPN,11,total parenteral nutrition,TPN,False
+RW,147,relative weight,Rw,False
+ET,32,endotracheal,ET (Elevated Tissue),False
+SOD,44,superoxide dismutase enzyme,SOD,False
+LA,38,local anaesthesia,Lactate,False
+PA,123,panic attacks,P.A.,False
+MDM2,23,double minute,MDM2,False
+DTI,194,direct thrombin inhibitor,DTI,False
+SK,132,serum potassium,SK (sk),False
+TAP,133,transporter associated with antigen processing,TAP,False
+MSCT,22,multislice computed tomography,Magnetic Resonance Spectroscopy with Computed Tomography,False
+AP,32,antipsychotic,"AP (abbreviation) means ""per second"" in biomedical contexts.",False
+PCs,134,plasma cells,PCs,False
+DCN,278,dorsal cochlear nucleus,DCN,False
+SAPK/JNK,13,stressactivated protein kinase,SAPK/JNK,False
+CCAM,6,congenital cystic adenomatoid malformation,CCAM,False
+WR,3,walter reed,WR,False
+HR,67,hormone receptor,HR,False
+Neuro-2a,34,neuroblastoma cell line,N2A,False
+TSAb,133,thyroid stimulating,TSH Abnormality,False
+F1,44,first formant,F1,False
+SpA,46,spondyloarthritis,SpA,False
+MOX,148,moxidectin,MOX,False
+Pc,133,corrected p,Pc,False
+LS,68,lung surfactant,LS: Length Systolic,False
+S1,138,myosin,"S1 (abbreviation) means ""one"" in biomedical contexts, specifically referring to the number one.",False
+CVR,25,cardiovascular reactivity,CVR,False
+SpA,10,spondyloarthritis,SpA,False
+TM,101,tunicamycin,TM,False
+GHS,53,general household survey,GHS,False
+TRAMP,125,transgenic adenocarcinoma of the mouse prostate,TRAMP,False
+TVR,75,target vessel revascularization,TVR (transient ventricular response),False
+NRK,227,normal rat kidney cells,NRK,False
+ET,15,endometrial thickness,ET (15),False
+EC,88,elongation complex,EC (88),False
+PO,74,protein oxidation,"PO stands for ""Patient Order.""",False
+AFB,41,aortofemoral bypass,AFB,False
+SREs,6,skeletalrelated events,SREs,False
+VL,91,ventrolateral,VLC,False
+CP,40,ciliary processes,CP (context: 40),False
+TRC,9,total renin concentration,TRC,False
+MIT,7,injection therapy,MIT,False
+ACP,67,advance care planning,ACP,False
+beta-gal,3,betagalactosidase gene,β-Gal,False
+SI,117,substantia innominata,SI (117),False
+IMB,97,immunomagnetic beads,IMB,False
+MVD,9,mitral valve disease,MVD,False
+WM,158,whole milk,"WM (abbreviation) means ""with"" in English.",False
+LDR,16,longdistance runners,LDR,False
+BDI,88,beck depression inventory,BDI,False
+ALP,30,alkaline,ALP,False
+CM,73,chorismate mutase,"CM (for ""cardiometabolic syndrome"")",False
+DEX,46,hdexamethasone,DEX,False
+NYHA,66,new york heart association classification,NYHA,False
+PI,57,hydrolysis of phosphoinositides,PI,False
+SLEDAI,33,disease activity,SLEDAI,False
+PTB,55,pulmonary tb,PTB,False
+CAS,151,coronary artery spasm,CAS,False
+sIL-2R,55,soluble interleukin receptor levels,sIL-2RA,False
+ECC,0,early childhood caries,ECG,False
+AMI,0,amifostine,AMI,False
+SMRs,118,standardized mortality ratios,SMR,False
+UCVA,29,uncorrected,UCVA,False
+RPI,7,ribosephosphate isomerase,RPI,False
+ARE,95,antioxidant responsive element,A,False

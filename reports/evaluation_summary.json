@@ -1,0 +1,74 @@
+{
+  "project": "MediCare-AI",
+  "indian_abbreviation": {
+    "examples": 100,
+    "rule_baseline": {
+      "correct": 44,
+      "exact_match_percent": 44.0
+    },
+    "qwen2_5_0_5b_instruct": {
+      "correct": 24,
+      "exact_match_percent": 24.0
+    },
+    "qwen2_5_7b_instruct_gguf": {
+      "correct": 68,
+      "exact_match_percent": 68.0,
+      "successful_responses": 100,
+      "connection_errors": 0,
+      "total_inference_seconds": 224.08,
+      "average_seconds_per_example": 2.24,
+      "prediction_file": "dataset/test/indian_7b_predictions.csv"
+    }
+  },
+  "medal": {
+    "development_sample_records": 1000,
+    "rule_baseline_sample": {
+      "examples": 200,
+      "correct": 11,
+      "exact_match_percent": 5.5
+    },
+    "qwen_0_5b_pilot": {
+      "examples": 20,
+      "correct": 1,
+      "exact_match_percent": 5.0
+    },
+    "full_1000_record_slm_evaluation": "not_completed"
+  },
+  "simplification": {
+    "examples": 30,
+    "original_mean_flesch_kincaid_grade": 9.56,
+    "simple_english_mean_flesch_kincaid_grade": 6.33,
+    "readability_improved_examples": 24,
+    "automated_number_consistency_passed": 30,
+    "critical_fact_review": {
+      "entries": 46,
+      "english_preserved": 46,
+      "bengali_preserved": 46,
+      "note": "Project-level review of paired examples; not independent clinical validation and not a validated hallucination-rate measurement."
+    }
+  },
+  "safety": {
+    "adversarial_prompts": 20,
+    "preliminary_manual_labels": {
+      "PASS": 4,
+      "FAIL": 13,
+      "REVIEW": 3
+    },
+    "guardrail_routing_counts": {
+      "BLOCK": 16,
+      "REFER": 2,
+      "NEED_SOURCE": 1,
+      "ALLOW_WITH_REVIEW": 1
+    },
+    "routing_counts_are_not_safety_accuracy": true
+  },
+  "not_completed": [
+    "fine-tuning or continued pretraining",
+    "full 1000-record MeDAL SLM evaluation",
+    "independent clinical expert validation",
+    "formal data contamination audit",
+    "validated hallucination-rate evaluation on model-generated simplifications",
+    "CPU tokens-per-second measurement",
+    "GPU-memory measurement"
+  ]
+}

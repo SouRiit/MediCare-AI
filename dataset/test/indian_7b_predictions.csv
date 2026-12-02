@@ -1,0 +1,101 @@
+﻿ABBREVIATION,CONTEXT,EXPECTED,PREDICTION,EXACT_MATCH,ERROR,INFERENCE_SECONDS
+OD,Medication frequency documented as once daily,Once daily,Once Daily,True,,19.065
+BD,Medication frequency documented as twice daily,Twice daily,Twice Daily,True,,1.798
+TDS,Medication frequency documented as three times daily,Three times daily,Three times daily,True,,1.82
+QID,Medication frequency documented as four times daily,Four times daily,Four times daily,True,,1.956
+HS,Medication instruction refers to bedtime,At bedtime,Hourly before sleep,False,,2.067
+SOS,Medication instruction says use if required,If required,As needed,False,,1.652
+PRN,Medication is documented for use when needed,As needed,As Needed,True,,1.446
+STAT,Clinical order is marked for immediate attention,Immediately,STAT,False,,1.227
+PO,Medicine administration is documented by mouth,By mouth (oral),by mouth,False,,1.448
+IV,Fluid administration is documented through a vein,Intravenous,Intravenous,True,,1.655
+IM,Injection administration is documented into muscle,Intramuscular,Intramuscular,True,,1.917
+SC,Injection administration is documented under the skin,Subcutaneous,Subcutaneous,True,,1.685
+SL,Medicine is documented for placement under the tongue,Sublingual,Sublingual,True,,1.681
+NPO,Patient is instructed to take nothing by mouth,Nil per oral,Nothing by mouth,False,,1.702
+TOP,Medicine administration is documented on the skin,Topical,Topical,True,,1.434
+BP,Nurse records the patient's blood pressure,Blood pressure,Blood Pressure,True,,1.424
+HR,Monitor records the patient's heart rate,Heart rate,Heart Rate,True,,1.435
+PR,Clinical chart records the patient's pulse rate,Pulse rate,Pulse Rate,True,,1.688
+RR,Nurse records the patient's respiratory rate,Respiratory rate,Respiratory Rate,True,,1.917
+SpO2,Pulse oximeter records oxygen saturation,Peripheral oxygen saturation,SpO2: Oxygen saturation,False,,2.418
+SOB,Patient reports difficulty breathing,Shortness of breath,Shortness of breath,True,,1.924
+DOE,Patient reports breathlessness during exertion,Dyspnea on exertion,Dad's Occupation,False,,1.913
+CP,Patient reports chest discomfort in the clinical note,Chest pain,Chest Pain,True,,1.676
+LOC,Clinical note describes a change in consciousness,Level of consciousness,Level of Consciousness,True,,1.935
+GCS,Doctor records a neurological consciousness score,Glasgow Coma Scale,Glasgow Coma Scale,True,,2.434
+PMH,Doctor reviews the patient's previous medical conditions,Past medical history,Patient Medical History,False,,1.785
+PSH,Doctor reviews the patient's previous operations,Past surgical history,Previous Surgery History,False,,1.726
+FH,Clinical note records diseases in the family,Family history,Family History,True,,1.482
+SH,Clinical note records lifestyle and social background,Social history,Social history,True,,1.495
+ROS,Doctor reviews symptoms across body systems,Review of systems,Review of Systems,True,,1.732
+PE,Doctor performs a general physical examination,Physical examination,Physical Examination,True,,1.483
+PT,Coagulation laboratory report records PT,Prothrombin time,Prothrombin Time,True,,2.265
+F/U,Patient is asked to attend a later review visit,Follow-up,Follow-up,True,,1.523
+OPD,Patient attends a hospital outpatient clinic,Outpatient department,Outpatient Department,True,,1.789
+IPD,Patient is admitted for inpatient hospital care,Inpatient department,Inpatient Hospital Admission,False,,2.027
+ER,Patient arrives at the emergency room,Emergency room,Emergency Room,True,,1.532
+ICU,Patient receives intensive monitoring and care,Intensive care unit,Intensive Care Unit,True,,2.007
+HDU,Patient receives high-dependency monitoring,High dependency unit,High-Dependency Unit,True,,2.0
+OT,Patient is prepared for a surgical procedure,Operation theatre,Occupational Therapy,False,,1.741
+NICU,Newborn receives specialized intensive care,Neonatal intensive care unit,Neonatal Intensive Care Unit,True,,2.742
+PICU,Child receives specialized intensive care,Paediatric intensive care unit,Pediatric Intensive Care Unit,False,,2.452
+CBC,Laboratory report includes blood cell counts,Complete blood count,Complete Blood Count,True,,1.754
+Hb,Blood report records haemoglobin level,Haemoglobin,Hemoglobin,False,,1.759
+TLC,Blood report records total leukocyte count,Total leukocyte count,Total Leukocyte Count,True,,2.29
+DLC,Blood report records different types of leukocytes,Differential leukocyte count,Differential Leukocyte Count,True,,2.513
+ESR,Laboratory report records erythrocyte sedimentation,Erythrocyte sedimentation rate,Erythrocyte Sedimentation Rate,True,,3.295
+CRP,Laboratory report measures an inflammatory marker,C-reactive protein,C-Reactive Protein,True,,1.994
+RBS,Blood glucose is measured at a random time,Random blood sugar,Random Blood Sugar,True,,1.844
+FBS,Blood glucose is measured after fasting,Fasting blood sugar,Fasting Blood Sugar,True,,2.176
+PPBS,Blood glucose is measured after a meal,Postprandial blood sugar,Postprandial Blood Sugar,True,,2.543
+LFT,Blood panel ordered to assess liver enzymes and bilirubin,Liver function test,Liver Function Tests,False,,1.845
+RBS,"Blood glucose checked at an unspecified time, not tied to fasting",Random blood sugar,Random Blood Sugar,True,,1.873
+FBS,Blood glucose measured after an overnight fast,Fasting blood sugar,Fasting Blood Sugar,True,,2.038
+PPBS,Blood glucose measured two hours after a meal,Postprandial blood sugar,Post-prandial blood sugar,False,,2.582
+HbA1c,Three-month average blood glucose marker in a diabetes review,Glycated haemoglobin,Hemoglobin A1c,False,,2.604
+ECG,Cardiac tracing recorded using electrodes on the chest and limbs,Electrocardiogram,Electrocardiogram,True,,2.35
+CXR,Radiology request for a frontal chest image,Chest X-ray,Chest X-ray,True,,2.155
+USG,Imaging report describing an abdominal ultrasound examination,Ultrasonography,Ultrasound,False,,1.566
+CT,Radiology report describing cross-sectional images acquired with X-rays,Computed tomography,Computed Tomography,True,,1.829
+MRI,Radiology report describing magnetic-field-based cross-sectional images,Magnetic resonance imaging,Magnetic Resonance Imaging,True,,2.544
+ANC,Pregnancy clinic record for routine antenatal visits,Antenatal care,Absolute Neutrophil Count,False,,2.623
+PNC,Maternal follow-up visit after delivery,Postnatal care,Postpartum Nutrition Counseling,False,,2.279
+LSCS,Operative note describing delivery through abdominal and uterine incisions,Lower segment caesarean section,Lower Segment Caesarean Section,True,,2.89
+PV,Gynaecology examination note describing an examination through the vagina,Per vaginam,Pelvic Vault,False,,2.001
+D&C,Gynaecology procedure note describing dilation of the cervix and removal of uterine contents,Dilatation and curettage,Dilation and Curettage,False,,2.68
+MTP,Clinical note referring to a legally induced termination of pregnancy,Medical termination of pregnancy,Medical Termination of Pregnancy,True,,2.302
+PPH,Delivery note documenting excessive bleeding after childbirth,Postpartum haemorrhage,Postpartum Hemorrhage,False,,2.509
+PROM,Obstetric note documenting rupture of membranes before labour begins,Premature rupture of membranes,PROM: Rupture of Membranes,False,,3.477
+PIH,Antenatal note documenting hypertension arising during pregnancy,Pregnancy-induced hypertension,Pregnancy-induced hypertension,True,,2.261
+IUGR,Ultrasound report noting fetal growth below the expected level,Intrauterine growth restriction,Intrauterine Growth Restriction,True,,2.767
+EDD,Antenatal record field for the estimated date of childbirth,Expected date of delivery,Estimated Date of Delivery,False,,2.053
+LMP,Menstrual history field recording the first day of the last menstrual period,Last menstrual period,Last Menstrual Period,True,,2.252
+G/P,Obstetric history field summarising pregnancies and births,Gravida and para,Gravida and Parousia,False,,2.652
+BMI,Clinic record comparing weight with height squared,Body mass index,Body Mass Index,True,,1.692
+BSA,Clinical calculation note referring to a person's body surface area,Body surface area,Body Surface Area,True,,1.737
+UTI,Assessment note describing infection involving the urinary tract,Urinary tract infection,Urinary Tract Infection,True,,2.417
+URTI,"Clinical note describing infection of the nose, throat or other upper airways",Upper respiratory tract infection,Upper Respiratory Tract Infection,True,,2.684
+LRTI,Clinical note describing infection involving the lower airways or lungs,Lower respiratory tract infection,Lower Respiratory Tract Infection,True,,2.686
+COPD,Respiratory clinic note describing chronic airflow limitation,Chronic obstructive pulmonary disease,Chronic Obstructive Pulmonary Disease,True,,2.904
+CHF,Cardiology note describing a syndrome of impaired cardiac pumping or filling,Congestive heart failure,Chronic Heart Failure,False,,1.969
+CAD,Cardiology report describing disease of the coronary arteries,Coronary artery disease,Coronary Artery Disease,True,,2.427
+MI,Emergency note describing myocardial muscle injury due to reduced blood supply,Myocardial infarction,Myocardial Infarction,True,,2.423
+CVA,Neurology note describing an acute cerebrovascular event,Cerebrovascular accident,Cerebrovascular Accident,True,,2.176
+TIA,Neurology note describing brief focal neurological dysfunction without acute infarction,Transient ischemic attack,Transient Ischemic Attack,True,,2.2
+DVT,Leg Doppler report describing a clot in a deep vein,Deep vein thrombosis,Deep Vein Thrombosis,True,,2.67
+AKI,Renal note describing a sudden decline in kidney function,Acute kidney injury,Acute Kidney Injury,True,,2.203
+CKD,Renal clinic note describing persistent kidney damage or reduced kidney function,Chronic kidney disease,Chronic Kidney Disease,True,,2.168
+UO,Nursing chart recording the volume of urine passed over a period,Urine output,Urooutput,False,,1.763
+I/O,Ward chart recording fluids taken in and fluids lost,Intake and output,Input/Output,False,,1.703
+IVF,Treatment chart referring to fluids administered through a vein,Intravenous fluids,Intravenous Fertilization,False,,2.419
+NS,IV fluid order context specifying 0.9% sodium chloride solution,Normal saline,Normal Saline,True,,1.729
+RL,IV fluid chart context specifying a balanced electrolyte solution,Ringer's lactate,Right Leg,False,,1.463
+D5W,IV fluid chart context specifying 5% dextrose in water,5% dextrose in water,5% dextrose in water,True,,2.739
+ABG,Blood gas report obtained from an arterial blood sample,Arterial blood gas,Arterial Blood Gas,True,,2.155
+VBG,Blood gas report obtained from a venous blood sample,Venous blood gas,Venous Blood Gas,True,,1.924
+KFT,Laboratory panel requested to assess kidney function,Kidney function test,Kidney Function Tests,False,,1.925
+A/G,Laboratory report ratio comparing albumin with globulin,Albumin-to-globulin ratio,Albumin to Globulin Ratio,True,,2.426
+POD,Post-surgery progress note identifying the number of days since an operation,Postoperative day,Post-op Day,False,,1.733
+BPM,Monitor display showing the number of heart beats in one minute,Beats per minute,Beats Per Minute,True,,1.935
+GCS,"Neurological assessment documenting eye, verbal and motor responses",Glasgow Coma Scale,Glasgow Coma Scale,True,,2.414

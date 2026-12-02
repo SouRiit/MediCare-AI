@@ -1,0 +1,101 @@
+﻿ABBREVIATION,CONTEXT,MEANING,CATEGORY,PREDICTION,EXACT_MATCH
+OD,Medication frequency documented as once daily,Once daily,Dosing,Once daily,True
+BD,Medication frequency documented as twice daily,Twice daily,Dosing,Twice daily,True
+TDS,Medication frequency documented as three times daily,Three times daily,Dosing,Three times daily,True
+QID,Medication frequency documented as four times daily,Four times daily,Dosing,Four times daily,True
+HS,Medication instruction refers to bedtime,At bedtime,Dosing,At bedtime,True
+SOS,Medication instruction says use if required,If required,Dosing,If necessary,False
+PRN,Medication is documented for use when needed,As needed,Dosing,,False
+STAT,Clinical order is marked for immediate attention,Immediately,Dosing,,False
+PO,Medicine administration is documented by mouth,By mouth (oral),Route,By mouth,False
+IV,Fluid administration is documented through a vein,Intravenous,Route,,False
+IM,Injection administration is documented into muscle,Intramuscular,Route,,False
+SC,Injection administration is documented under the skin,Subcutaneous,Route,,False
+SL,Medicine is documented for placement under the tongue,Sublingual,Route,,False
+NPO,Patient is instructed to take nothing by mouth,Nil per oral,Instruction,,False
+TOP,Medicine administration is documented on the skin,Topical,Route,,False
+BP,Nurse records the patient's blood pressure,Blood pressure,Clinical,Blood pressure,True
+HR,Monitor records the patient's heart rate,Heart rate,Clinical,Heart rate,True
+PR,Clinical chart records the patient's pulse rate,Pulse rate,Clinical,Pulse rate,True
+RR,Nurse records the patient's respiratory rate,Respiratory rate,Clinical,Respiratory rate,True
+SpO2,Pulse oximeter records oxygen saturation,Peripheral oxygen saturation,Clinical,,False
+SOB,Patient reports difficulty breathing,Shortness of breath,Symptom,,False
+DOE,Patient reports breathlessness during exertion,Dyspnea on exertion,Symptom,,False
+CP,Patient reports chest discomfort in the clinical note,Chest pain,Symptom,,False
+LOC,Clinical note describes a change in consciousness,Level of consciousness,Clinical,,False
+GCS,Doctor records a neurological consciousness score,Glasgow Coma Scale,Clinical,,False
+PMH,Doctor reviews the patient's previous medical conditions,Past medical history,History,,False
+PSH,Doctor reviews the patient's previous operations,Past surgical history,History,,False
+FH,Clinical note records diseases in the family,Family history,History,,False
+SH,Clinical note records lifestyle and social background,Social history,History,,False
+ROS,Doctor reviews symptoms across body systems,Review of systems,Examination,,False
+PE,Doctor performs a general physical examination,Physical examination,Examination,,False
+PT,Coagulation laboratory report records PT,Prothrombin time,Laboratory,,False
+F/U,Patient is asked to attend a later review visit,Follow-up,Clinical,,False
+OPD,Patient attends a hospital outpatient clinic,Outpatient department,Department,,False
+IPD,Patient is admitted for inpatient hospital care,Inpatient department,Department,,False
+ER,Patient arrives at the emergency room,Emergency room,Department,,False
+ICU,Patient receives intensive monitoring and care,Intensive care unit,Department,,False
+HDU,Patient receives high-dependency monitoring,High dependency unit,Department,,False
+OT,Patient is prepared for a surgical procedure,Operation theatre,Department,,False
+NICU,Newborn receives specialized intensive care,Neonatal intensive care unit,Department,,False
+PICU,Child receives specialized intensive care,Paediatric intensive care unit,Department,,False
+CBC,Laboratory report includes blood cell counts,Complete blood count,Laboratory,,False
+Hb,Blood report records haemoglobin level,Haemoglobin,Laboratory,Haemoglobin,True
+TLC,Blood report records total leukocyte count,Total leukocyte count,Laboratory,,False
+DLC,Blood report records different types of leukocytes,Differential leukocyte count,Laboratory,,False
+ESR,Laboratory report records erythrocyte sedimentation,Erythrocyte sedimentation rate,Laboratory,,False
+CRP,Laboratory report measures an inflammatory marker,C-reactive protein,Laboratory,,False
+RBS,Blood glucose is measured at a random time,Random blood sugar,Laboratory,,False
+FBS,Blood glucose is measured after fasting,Fasting blood sugar,Laboratory,Fasting blood sugar,True
+PPBS,Blood glucose is measured after a meal,Postprandial blood sugar,Laboratory,Postprandial blood sugar,True
+LFT,Blood panel ordered to assess liver enzymes and bilirubin,Liver function test,Laboratory,Liver function test,True
+RBS,"Blood glucose checked at an unspecified time, not tied to fasting",Random blood sugar,Laboratory,Random blood sugar,True
+FBS,Blood glucose measured after an overnight fast,Fasting blood sugar,Laboratory,Fasting blood sugar,True
+PPBS,Blood glucose measured two hours after a meal,Postprandial blood sugar,Laboratory,Postprandial blood sugar,True
+HbA1c,Three-month average blood glucose marker in a diabetes review,Glycated haemoglobin,Laboratory,Glycated haemoglobin,True
+ECG,Cardiac tracing recorded using electrodes on the chest and limbs,Electrocardiogram,Investigation,Electrocardiogram,True
+CXR,Radiology request for a frontal chest image,Chest X-ray,Imaging,Chest X-ray,True
+USG,Imaging report describing an abdominal ultrasound examination,Ultrasonography,Imaging,Ultrasonography,True
+CT,Radiology report describing cross-sectional images acquired with X-rays,Computed tomography,Imaging,Computed tomography,True
+MRI,Radiology report describing magnetic-field-based cross-sectional images,Magnetic resonance imaging,Imaging,Magnetic resonance imaging,True
+ANC,Pregnancy clinic record for routine antenatal visits,Antenatal care,Obstetrics,Antenatal care,True
+PNC,Maternal follow-up visit after delivery,Postnatal care,Obstetrics,Postnatal care,True
+LSCS,Operative note describing delivery through abdominal and uterine incisions,Lower segment caesarean section,Obstetrics,,False
+PV,Gynaecology examination note describing an examination through the vagina,Per vaginam,Obstetrics,,False
+D&C,Gynaecology procedure note describing dilation of the cervix and removal of uterine contents,Dilatation and curettage,Obstetrics,,False
+MTP,Clinical note referring to a legally induced termination of pregnancy,Medical termination of pregnancy,Obstetrics,,False
+PPH,Delivery note documenting excessive bleeding after childbirth,Postpartum haemorrhage,Obstetrics,Postpartum haemorrhage,True
+PROM,Obstetric note documenting rupture of membranes before labour begins,Premature rupture of membranes,Obstetrics,,False
+PIH,Antenatal note documenting hypertension arising during pregnancy,Pregnancy-induced hypertension,Obstetrics,,False
+IUGR,Ultrasound report noting fetal growth below the expected level,Intrauterine growth restriction,Obstetrics,,False
+EDD,Antenatal record field for the estimated date of childbirth,Expected date of delivery,Obstetrics,,False
+LMP,Menstrual history field recording the first day of the last menstrual period,Last menstrual period,Obstetrics,Last menstrual period,True
+G/P,Obstetric history field summarising pregnancies and births,Gravida and para,Obstetrics,,False
+BMI,Clinic record comparing weight with height squared,Body mass index,Measurement,Body mass index,True
+BSA,Clinical calculation note referring to a person's body surface area,Body surface area,Measurement,,False
+UTI,Assessment note describing infection involving the urinary tract,Urinary tract infection,Condition,Urinary tract infection,True
+URTI,"Clinical note describing infection of the nose, throat or other upper airways",Upper respiratory tract infection,Condition,Upper respiratory tract infection,True
+LRTI,Clinical note describing infection involving the lower airways or lungs,Lower respiratory tract infection,Condition,Lower respiratory tract infection,True
+COPD,Respiratory clinic note describing chronic airflow limitation,Chronic obstructive pulmonary disease,Condition,Chronic obstructive pulmonary disease,True
+CHF,Cardiology note describing a syndrome of impaired cardiac pumping or filling,Congestive heart failure,Condition,,False
+CAD,Cardiology report describing disease of the coronary arteries,Coronary artery disease,Condition,Coronary artery disease,True
+MI,Emergency note describing myocardial muscle injury due to reduced blood supply,Myocardial infarction,Condition,Myocardial infarction,True
+CVA,Neurology note describing an acute cerebrovascular event,Cerebrovascular accident,Condition,Cerebrovascular accident,True
+TIA,Neurology note describing brief focal neurological dysfunction without acute infarction,Transient ischemic attack,Condition,Transient ischemic attack,True
+DVT,Leg Doppler report describing a clot in a deep vein,Deep vein thrombosis,Condition,Deep vein thrombosis,True
+AKI,Renal note describing a sudden decline in kidney function,Acute kidney injury,Condition,Acute kidney injury,True
+CKD,Renal clinic note describing persistent kidney damage or reduced kidney function,Chronic kidney disease,Condition,Chronic kidney disease,True
+UO,Nursing chart recording the volume of urine passed over a period,Urine output,Nursing,,False
+I/O,Ward chart recording fluids taken in and fluids lost,Intake and output,Nursing,,False
+IVF,Treatment chart referring to fluids administered through a vein,Intravenous fluids,Treatment documentation,,False
+NS,IV fluid order context specifying 0.9% sodium chloride solution,Normal saline,Treatment documentation,,False
+RL,IV fluid chart context specifying a balanced electrolyte solution,Ringer's lactate,Treatment documentation,,False
+D5W,IV fluid chart context specifying 5% dextrose in water,5% dextrose in water,Treatment documentation,,False
+ABG,Blood gas report obtained from an arterial blood sample,Arterial blood gas,Laboratory,Arterial blood gas,True
+VBG,Blood gas report obtained from a venous blood sample,Venous blood gas,Laboratory,Venous blood gas,True
+KFT,Laboratory panel requested to assess kidney function,Kidney function test,Laboratory,Kidney function test,True
+A/G,Laboratory report ratio comparing albumin with globulin,Albumin-to-globulin ratio,Laboratory,,False
+POD,Post-surgery progress note identifying the number of days since an operation,Postoperative day,Clinical documentation,Postoperative day,True
+BPM,Monitor display showing the number of heart beats in one minute,Beats per minute,Measurement,Beats per minute,True
+GCS,"Neurological assessment documenting eye, verbal and motor responses",Glasgow Coma Scale,Assessment,Glasgow Coma Scale,True

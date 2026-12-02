@@ -1,0 +1,31 @@
+﻿ID,MISSING_NUMBERS,ADDED_NUMBERS,CRITICAL_FACTS,FACTS_NEEDING_REVIEW,NUMBER_CHECK_PASS
+1,,,Maintain adequate hydration,Maintain adequate hydration,True
+2,,,Follow-up appointment date,Follow-up appointment date,True
+3,,,Dressing must remain clean and dry,Dressing must remain clean and dry,True
+4,,,Avoid strenuous activity until clinician review,Avoid strenuous activity until clinician review,True
+5,,,Fever threshold 102°F; return immediately,Fever threshold 102°F | return immediately,True
+6,,,Follow prescribed medication instructions exactly,Follow prescribed medication instructions exactly,True
+7,,,Report unexpected bleeding,Report unexpected bleeding,True
+8,,,Laboratory test and specified date,Laboratory test and specified date,True
+9,,,Keep discharge summary,Keep discharge summary,True
+10,,,Breathing difficulty; immediate medical attention,Breathing difficulty | immediate medical attention,True
+11,,,2 litres; fluid restriction exception,fluid restriction exception,True
+12,,,Follow-up after 7 days,Follow-up after 7 days,True
+13,,,Clean and dry; 48 hours,,True
+14,,,Immediate return; severe abdominal pain,Immediate return | severe abdominal pain,True
+15,,,Medicine after meals,Medicine after meals,True
+16,,,Avoid heavy lifting; 2 weeks,Avoid heavy lifting,True
+17,,,Complete antibiotics; 5 days,Complete antibiotics,True
+18,,,Urgent help; chest pain,Urgent help,True
+19,,,Blood test; 15 December,,True
+20,,,Dressing once daily,Dressing once daily,True
+21,,,Return if vomiting exceeds 24 hours,Return if vomiting exceeds 24 hours,True
+22,,,No driving; 24 hours,No driving,True
+23,,,Medication times: 8 AM and 8 PM,Medication times: 8 AM and 8 PM,True
+24,,,Immediate help; breathing difficulty,Immediate help | breathing difficulty,True
+25,,,Elevated; 30 minutes,Elevated,True
+26,,,Immediate return; fever above 102°F,Immediate return | fever above 102°F,True
+27,,,Wound review; 3 days,Wound review,True
+28,,,Avoid strenuous exercise until review,Avoid strenuous exercise until review,True
+29,,,Continue medicine; do not change dose,Continue medicine | do not change dose,True
+30,,,Medical attention; persistent bleeding,Medical attention | persistent bleeding,True
